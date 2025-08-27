@@ -47,7 +47,7 @@ The experimental code is organized into several functional blocks:
 
   - Provided in this repository, file `gl_alg.jl`.
 
-**3. Aouad's Algorithm**
+**3. Prof. Aouad's Algorithm**
 
   - Origin: Prof. Ali Aouad's code (with syntax updates for Julia 1.7.3).
 
@@ -55,17 +55,25 @@ The experimental code is organized into several functional blocks:
 
   - Not provided here: please refer to the original repository [DynamicNP](https://github.com/ma-aouad/DynamicNP), file `approx.jl`.
 
-**4. Customer Classes**
+**4. Upper Bound**
+
+  - Our implementation of an upper bound on the expected revenue.
+
+  - Used to evaluate our algorithm's performance against a theoretical benchmark.
+
+  - Provided in this repository, file `upper_bound.jl`.
+
+**5. Customer Classes**
 
   - Our implementation for generating customer preference structures (consideration sets and rankings).
 
   - Provided in this repository, file `cust_classes.jl`.
 
-**5. Main Experiment Runner**
+**6. Main Experiment Runner**
 
   - Coordinates the experiments by generating instances, running both algorithms, and collecting performance metrics.
 
-  - Largely follows Prof. Aouad's structure but adapted to include our algorithm and customer class generator.
+  - Largely follows Prof. Aouad's structure but adapted to include our algorithm, the upper bound, and the customer class generator.
 
   - Provided in this repository, file `run_experiments.jl`.
 

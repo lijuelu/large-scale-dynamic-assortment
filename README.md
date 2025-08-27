@@ -83,3 +83,7 @@ The `Instance` struct is originally defined by Prof. Aouad and is central to bot
 > "Instance is the user-instantiated type, describing the parameters of each generated instance of the dynamic assortment problem: number of products, customer types, distribution of the number of arrivals, and choice model."
 
 Since our implementation builds upon this structure, it is used throughout the code.
+
+## Detailed Experiment Results
+
+This repository also includes the detailed experiment results for each instance. These results can be found in the file `results_instances.xlsx` and correspond to the experiments described in the paper.

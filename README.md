@@ -1,32 +1,22 @@
 # large-scale-dynamic-assortment
-This directory provides an implementation of the greedy-like algorithm developed in *An Efficient Algorithm for Large-Scale Dynamic Assortment Planning Problems*.
+This repository provides an implementation of the greedy-like algorithm developed in *An Efficient Algorithm for Large-Scale Dynamic Assortment Planning Problems*.
 
 We are grateful to Prof. Ali Aouad for kindly sharing the Julia code of their algorithm developed in Approximation Algorithms for Dynamic Assortment Optimization Models, which allowed us to perform the comparison. Our implementation largely follows the structure of his code. The original code is available at the following repository: [DynamicNP](https://github.com/ma-aouad/DynamicNP).
 
 
 ## Environment & Dependencies
 
-This code was developed and tested using **Julia 1.7.3**.
+This implementation was developed with **Julia 1.7.3**.
 
 ### Key Libraries Used
 
-- `NPZ` – for reading/writing NumPy files
+- `NPZ` v0.4.2
 
-- `Distributions` – for probability distributions
+- `Distributions` v0.25.62
 
-- `Base.Cartesian` – for Cartesian indexing and iteration macros
+- `StatsBase` v0.33.21
 
-- `Random` – for random number generation
-
-- `LinearAlgebra` – for matrix operations
-
-- `StatsBase` – for basic statistical functions
-
-- `DataStructures` – for advanced data structures
-
-- `SparseArrays` – for handling sparse matrices
-
-- `DelimitedFiles` – for reading/writing delimited text files
+- `DataStructures` v0.18.13
 
 
 ## Code Structure and Attribution
